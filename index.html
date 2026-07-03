@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rohini Hajare — Java Full Stack Developer Portfolio. Skilled in HTML, CSS, JavaScript, Java, Spring Boot, and MySQL." />
+    <meta name="keywords" content="Rohini Hajare, Java Full Stack Developer, Portfolio, Spring Boot, MySQL, Web Developer India" />
+    <meta name="author" content="Rohini Hajare" />
+    <title>Rohini Hajare | Java Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+         NAVBAR
+    ============================================================ -->
+    <header id="header">
+        <nav class="navbar" role="navigation" aria-label="Main Navigation">
+            <div class="nav-logo">
+                Rohini<span class="accent">.</span>
+            </div>
+
+            <!-- Hamburger (mobile) -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home"      class="nav-link">Home</a></li>
+                <li><a href="#about"     class="nav-link">About</a></li>
+                <li><a href="#skills"    class="nav-link">Skills</a></li>
+                <li><a href="#projects"  class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact"   class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="resume.pdf" class="resume-btn" id="resume-btn" download>
+                <i class="fas fa-download"></i> Resume
+            </a>
+        </nav>
+    </header>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section id="home" class="hero">
+        <!-- Animated background blobs -->
+        <div class="blob blob-1" aria-hidden="true"></div>
+        <div class="blob blob-2" aria-hidden="true"></div>
+        <div class="blob blob-3" aria-hidden="true"></div>
+
+        <div class="hero-content">
+            <p class="hero-greeting">👋 Hello, I'm</p>
+            <h1 class="hero-name">Rohini Hajare</h1>
+            <h2 class="hero-title">
+                <span class="typing-wrapper">
+                    <span class="typing" id="typing-text"></span>
+                    <span class="cursor" aria-hidden="true">|</span>
+                </span>
+            </h2>
+            <p class="hero-description">
+                Passionate Java Full Stack Developer skilled in HTML, CSS, JavaScript, Java, Spring Boot and MySQL.
+                I build responsive web applications with clean UI and efficient backend solutions.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary" id="view-projects-btn">
+                    <i class="fas fa-code"></i> View Projects
+                </a>
+                <a href="#contact" class="btn btn-outline" id="hire-me-btn">
+                    <i class="fas fa-paper-plane"></i> Hire Me
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://www.linkedin.com/in/rohini-hajare" class="social-icon" id="linkedin-icon" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/" class="social-icon" id="github-icon" target="_blank" rel="noopener" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:hajarerohini504@gmail.com" class="social-icon" id="email-icon" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://instagram.com/" class="social-icon" id="instagram-icon" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image-wrap">
+            <div class="hero-image-ring"></div>
+            <div class="hero-img-container">
+                <img src="images/profile.jpg" alt="Rohini Hajare — Java Full Stack Developer" class="hero-img" id="hero-profile-img" />
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down-arrow" aria-label="Scroll to About">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <!-- Left: stats cards -->
+                <div class="about-stats">
+                    <div class="stat-card" id="stat-skills">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-number">6+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-card" id="stat-degree">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-number">B.E.</div>
+                        <div class="stat-label">Electronics &amp; Comm.</div>
+                    </div>
+                </div>
+
+                <!-- Right: text content -->
+                <div class="about-text">
+                    <div class="about-card glass-card">
+                        <h3><i class="fas fa-user-circle accent-icon"></i> Who Am I?</h3>
+                        <p>
+                            I am an aspiring <strong>Java Full Stack Developer</strong> with a passion for building
+                            responsive websites and dynamic web applications. I have hands-on experience with
+                            HTML, CSS, JavaScript, Java, Spring Boot and MySQL.
+                        </p>
+                        <p>
+                            My goal is to create user-friendly applications that solve real-world problems while
+                            continuously learning new technologies.
+                        </p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <h3><i class="fas fa-bullseye accent-icon"></i> Career Objective</h3>
+                        <p>
+                            Seeking an opportunity to work in a growth-oriented organization where I can apply
+                            my technical knowledge, enhance my programming skills, and contribute to innovative
+                            software solutions.
+                        </p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <h3><i class="fas fa-id-card accent-icon"></i> Personal Details</h3>
+                        <ul class="details-list">
+                            <li><span class="detail-label"><i class="fas fa-user"></i> Name</span><span>Rohini Hajare</span></li>
+                            <li><span class="detail-label"><i class="fas fa-laptop-code"></i> Role</span><span>Java Full Stack Developer</span></li>
+                            <li><span class="detail-label"><i class="fas fa-envelope"></i> Email</span><span>hajarerohini504@gmail.com</span></li>
+                            <li><span class="detail-label"><i class="fas fa-phone"></i> Phone</span><span>+91 9036883656</span></li>
+                            <li><span class="detail-label"><i class="fas fa-map-marker-alt"></i> Location</span><span>India</span></li>
+                            <li><span class="detail-label"><i class="fas fa-language"></i> Languages</span><span>English, Hindi, Marathi</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================ -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My Skills</h2>
+            </div>
+
+            <div class="skills-wrapper skills-single">
+                <!-- Tech Cards -->
+                <div class="tech-cards">
+                    <h3 class="skills-subtitle">Technologies &amp; Tools</h3>
+                    <div class="tech-grid">
+                        <div class="tech-card" id="tech-html">
+                            <i class="fab fa-html5 tech-icon html-color"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-card" id="tech-css">
+                            <i class="fab fa-css3-alt tech-icon css-color"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-card" id="tech-java">
+                            <i class="fab fa-java tech-icon java-color"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-card" id="tech-spring">
+                            <i class="fas fa-leaf tech-icon spring-color"></i>
+                            <span>Spring Boot</span>
+                        </div>
+                        <div class="tech-card" id="tech-jdbc">
+                            <i class="fas fa-plug tech-icon jdbc-color"></i>
+                            <span>JDBC</span>
+                        </div>
+                        <div class="tech-card" id="tech-jee">
+                            <i class="fas fa-server tech-icon jee-color"></i>
+                            <span>JEE</span>
+                        </div>
+                        <div class="tech-card" id="tech-mysql">
+                            <i class="fas fa-database tech-icon mysql-color"></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+    ============================================================ -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: Interview Portal -->
+                <article class="project-card glass-card no-img" id="project-interview">
+                    <div class="project-body">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-laptop-code project-icon"></i>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">HTML/CSS</span>
+                        </div>
+                        <h3>Interview Portal</h3>
+                        <ul class="project-points">
+                            <li>A complete Java Full Stack web application with Login, Registration and Dashboard.</li>
+                            <li>Includes Aptitude Test, Coding Challenges and Company-wise Interview Questions.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 2: Gas Monitoring System -->
+                <article class="project-card glass-card no-img" id="project-gas">
+                    <div class="project-body">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-fire-extinguisher project-icon"></i>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Arduino Uno</span>
+                            <span class="tag">MQ2 Sensor</span>
+                            <span class="tag">IoT</span>
+                        </div>
+                        <h3>Gas Monitoring System using Arduino <span class="project-role">| Project Coordinator</span></h3>
+                        <ul class="project-points">
+                            <li>Developed a gas monitoring system using Arduino Uno and MQ2 gas sensor to detect harmful gases like LPG.</li>
+                            <li>Implemented buzzer and LED alert mechanism for safety indication.</li>
+                            <li>Used sensors and microcontroller concepts for monitoring gas concentration levels.</li>
+                            <li>Designed for home safety and industrial monitoring applications.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 3: IoT Accident Detection -->
+                <article class="project-card glass-card no-img" id="project-iot">
+                    <div class="project-body">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-map-marker-alt project-icon"></i>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">IoT</span>
+                            <span class="tag">GPS</span>
+                            <span class="tag">Sensors</span>
+                        </div>
+                        <h3>IoT Enabled Accident Detection and Rescue System</h3>
+                        <ul class="project-points">
+                            <li>Developed an IoT-based accident detection system to improve emergency response during road accidents.</li>
+                            <li>Used sensors and GPS technology to detect accidents and send live location details automatically.</li>
+                            <li>Improved rescue communication through real-time monitoring and alert systems.</li>
+                            <li>Learned practical implementation of IoT concepts and sensor integration.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 4: Employee Management System -->
+                <article class="project-card glass-card no-img" id="project-emp">
+                    <div class="project-body">
+                        <div class="project-icon-wrap">
+                            <i class="fas fa-users-cog project-icon"></i>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">JDBC</span>
+                        </div>
+                        <h3>Employee Management System</h3>
+                        <ul class="project-points">
+                            <li>Developed an Employee Management System for managing employee records efficiently.</li>
+                            <li>Implemented CRUD operations for adding, updating, deleting, and viewing employee details.</li>
+                            <li>Used Java and SQL concepts for backend logic and database management.</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION
+    ============================================================ -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item" id="edu-degree">
+                    <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2022 – 2025</span>
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="timeline-institute">Electronics &amp; Communication Engineering</p>
+                        <p>Focused on Java Programming, Web Development, and Database Management with a comprehensive understanding of software engineering principles.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="edu-training">
+                    <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2025 – 2026</span>
+                        <h3>Java Full Stack Training</h3>
+                        <p class="timeline-institute">Full Stack Development Program</p>
+                        <p>Intensive training in HTML, CSS, JavaScript, Java, Spring Boot, and MySQL covering both frontend and backend development with real-world projects.</p>
+                    </div>
+                </div>
+
+                
+                    
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+
+            <div class="contact-wrapper">
+
+                <!-- Info Side -->
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm currently open to new opportunities. Whether you have a project in mind, want to collaborate, or just want to say hello — my inbox is always open!</p>
+
+                    <div class="contact-details">
+                        <a href="mailto:hajarerohini504@gmail.com" class="contact-item" id="contact-email">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">hajarerohini504@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+919036883656" class="contact-item" id="contact-phone">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 9036883656</span>
+                            </div>
+                        </a>
+                        <div class="contact-item" id="contact-location">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/rohini-hajare" class="csocial-btn" id="csocial-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/" class="csocial-btn" id="csocial-github" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://instagram.com/" class="csocial-btn" id="csocial-instagram" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:hajarerohini504@gmail.com" class="csocial-btn" id="csocial-email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <form class="contact-form glass-card" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="form-name">Full Name</label>
+                        <input type="text" id="form-name" name="name" placeholder="Your Name" required autocomplete="name" />
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Email Address</label>
+                        <input type="email" id="form-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject">Subject</label>
+                        <input type="text" id="form-subject" name="subject" placeholder="Project / Collaboration / Job Offer" />
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="send-message-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-logo">Rohini<span class="accent">.</span></div>
+            <p class="footer-copy">© 2026 Rohini Hajare &mdash; All Rights Reserved</p>
+            <p class="footer-made">Designed &amp; Built with <span class="heart">❤️</span> using HTML &amp; CSS</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <a href="#home" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- ============================================================
+         JAVASCRIPT
+    ============================================================ -->
+    <script>
+        /* ── Navbar scroll effect ── */
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        /* ── Hamburger menu ── */
+        const hamburger = document.getElementById('hamburger');
+        const navLinks  = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => {
+            const open = navLinks.classList.toggle('open');
+            hamburger.classList.toggle('open', open);
+            hamburger.setAttribute('aria-expanded', String(open));
+        });
+        navLinks.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('open');
+                hamburger.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        /* ── Active nav link on scroll ── */
+        const sections = document.querySelectorAll('section[id]');
+        const navAnchors = document.querySelectorAll('.nav-link');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navAnchors.forEach(a => a.classList.remove('active'));
+                    const active = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+                    if (active) active.classList.add('active');
+                }
+            });
+        }, { threshold: 0.4 });
+        sections.forEach(s => observer.observe(s));
+
+        /* ── Typing animation ── */
+        const roles = ['Java Full Stack Developer', 'Software Developer', 'Frontend Developer', 'Backend Developer'];
+        let rIdx = 0, cIdx = 0, deleting = false;
+        const typingEl = document.getElementById('typing-text');
+        function type() {
+            const word = roles[rIdx];
+            typingEl.textContent = deleting ? word.slice(0, --cIdx) : word.slice(0, ++cIdx);
+            if (!deleting && cIdx === word.length) {
+                setTimeout(() => { deleting = true; }, 2000);
+            } else if (deleting && cIdx === 0) {
+                deleting = false;
+                rIdx = (rIdx + 1) % roles.length;
+            }
+            setTimeout(type, deleting ? 50 : 100);
+        }
+        type();
+
+        /* ── Skill bar animation on scroll ── */
+        const fills = document.querySelectorAll('.progress-fill');
+        const barObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.width = entry.target.dataset.width + '%';
+                    barObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+        fills.forEach(f => barObserver.observe(f));
+
+        /* ── Scroll-reveal animation ── */
+        const revealEls = document.querySelectorAll('.glass-card, .stat-card, .tech-card, .timeline-item, .hero-content, .hero-image-wrap');
+        const revealObs = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    revealObs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        revealEls.forEach(el => revealObs.observe(el));
+
+        /* ── Scroll to top button ── */
+        const scrollTopBtn = document.getElementById('scroll-top-btn');
+        window.addEventListener('scroll', () => {
+            scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+        });
+
+        /* ── Contact form submission feedback ── */
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const btn = document.getElementById('send-message-btn');
+            btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+            btn.style.background = 'linear-gradient(135deg,#10b981,#059669)';
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+                btn.style.background = '';
+                contactForm.reset();
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>
